@@ -2,7 +2,7 @@
 
 Aerospace Engineering Student at Concordia University (Gina Cody School) | Incoming Hybrid-Electric Propulsion (HEP) Engineering Intern | Global Process Compliance Intern at Pratt & Whitney Canada
 
-Specializing in structures, design, and simulation. Experienced in CATIA V5, Siemens NX, ANSYS FEA/CFD, Arduino controls, and technical process documentation.
+Specializing in Aerodynamics & Propulsion. Experienced in CATIA V5, Siemens NX, ANSYS FEA/CFD, Arduino controls, and technical process documentation.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathan-forlini)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Jonathanforlini@gmail.com)
