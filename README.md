@@ -13,10 +13,10 @@ Specializing in Aerodynamics & Propulsion. Experienced in CATIA V5, Siemens NX, 
 
 | Category | Tools / Competencies |
 | :--- | :--- |
-| **CAD & PLM** | CATIA V5, Siemens NX, SolidWorks, Fusion 360, OpenVSP, AutoCAD, Enovia V6 |
-| **Simulation & Analysis** | ANSYS (Fluent / Mechanical), Finite Element Analysis (FEA), Computational Fluid Dynamics (CFD) |
-| **Programming & Dev** | MATLAB/Simulink, Python, C++, Arduino IDE, Git/GitHub |
-| **Operations & Data** | Project Management (Co-Lead PM), Continuous Improvement (CORE Framework), Business Process Management (BPM), Global Process Compliance, Power BI, Advanced Excel |
+| **CAD, PLM & Simulation** | CATIA V5, Siemens NX, SolidWorks, Enovia V6, OpenVSP, ANSYS (Fluent / Mechanical) |
+| **Programming & Data** | MATLAB/Simulink, Python, C++, Arduino IDE, Power BI, Advanced Excel, SAP/ERP |
+| **Competencies** | Aerodynamic Analysis (CFD), Structural Analysis (FEA), Test Procedures, Requirements Management, Parametric Design, Data Analysis |
+| **Clearances & Certs** | Controlled Goods (CGD) Clearance, WHMIS 2015, Hazardous Waste Management |
 | **Manufacturing** | Additive Manufacturing (3D Printing), Mechanical Fabrication, Hands-on Assembly |
 | **Languages** | Bilingual (English, French) |
 
@@ -25,16 +25,17 @@ Specializing in Aerodynamics & Propulsion. Experienced in CATIA V5, Siemens NX, 
 ## Professional Highlights (Pratt & Whitney Canada)
 
 *   **Incoming Hybrid-Electric Propulsion (HEP) Engineering Intern (Fall 2026):** Selected for a consecutive rotation supporting electrical propulsion system design, powertrain integration, and flight-test data verification.
-*   **Global Process Compliance Intern (Summer 2026):** Serving as co-lead PM for the high-priority RLPM initiative. Facilitating cross-functional CORE workshops to align departments, bridge operational gaps, and deploy business-wide workflow maps. Fast-tracked an intensive 90-day training curriculum in 5 weeks.
+*   **Global Process Compliance Intern (Summer 2026):** Serving as Project Manager (PM) for the high-priority RLPM initiative. Facilitating cross-functional CORE workshops to align departments, bridge operational gaps, and deploy business-wide workflow maps. Fast-tracked an intensive 90-day training curriculum in 5 weeks.
 
 ---
 
 ## Projects
 
-### 1. Troitsky Bridge Building Competition — Structural Lead
-**Concordia University | Concordia Bridge Building Team | 2025 – 2026**
+### 1. Concordia Bridge Building Team — Executive & Technical Leadership
+**Concordia University | Montreal, QC | 2025 – Present**
 
-Directed the parametric CAD design and physical fabrication of a ~1.3m span bridge. Optimized structural geometries to sustain a **486 kg ultimate crushing load**, achieving the highest structural efficiency among all Concordia entries and ranking **9th out of 31 teams nationally**.
+* **Sponsorship Director (July 2026 – Present):** Appointed to the Executive Committee to direct a 3-tier corporate outreach strategy; segmenting B2B value propositions across Civil, Mechanical, and Financial sectors to secure financial capital and in-kind material partnerships.
+* **Structural Lead – Troitsky Competition (June 2025 – July 2026):** Directed the parametric CAD design and physical fabrication of a ~1.3m span bridge. Optimized structural geometries to sustain a **486 kg ultimate crushing load**, achieving the highest structural efficiency among all Concordia entries and ranking **9th out of 31 teams nationally**.
 
 *   **Engineering Blueprints & Assembly Documentation:**
     *   [Initial Truss Configuration (PDF)](Initial-Truss-Configuration.pdf)
@@ -163,7 +164,7 @@ Conducted 2D fluid flow simulations on a **NACA 0008 airfoil profile** using ANS
 
 ## Contact & Professional Networks
 
-Feel free to connect with me to discuss design structures, simulation workflows, or process optimization frameworks.
+Connect with me via LinkedIn or email regarding aerospace engineering opportunities, advanced simulation workflows, or core process optimization frameworks.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathan-forlini) 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Jonathanforlini@gmail.com)
