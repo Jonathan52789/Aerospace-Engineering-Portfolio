@@ -134,8 +134,8 @@ A selection of aerospace-focused CATIA V5 models demonstrating parametric part d
 #### Wing Spar & Bracket Assembly
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/6c3cc439-24f6-42e5-be48-e0546ca04aad" width="48%" alt="Spar">
-  <img src="https://github.com/user-attachments/assets/6c3cc439-24f6-42e5-be48-e0546ca04aad" width="31%" alt="Lug">
+  <img src="https://github.com/user-attachments/assets/7f03535a-2840-4a9c-bfad-9fe29e3694d1" width="48%" alt="Spar">
+  <img src="https://github.com/user-attachments/assets/6c3cc439-24f4-42e5-be48-e0546ca04aad" width="31%" alt="Lug">
 </p>
 <p align="center">
   <img src="https://github.com/user-attachments/assets/4272fa3b-64c3-48b9-8225-f5395d0832d7" width="70%" alt="Assembly Spar and Lug">
