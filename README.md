@@ -9,13 +9,13 @@ This portfolio highlights selected engineering projects involving structural des
 
 ---
 
-## Technical Skills
+## Engineering Toolkit
 
 | Category | Tools / Competencies |
 | :--- | :--- |
 | **CAD, PLM & Simulation** | CATIA V5, Siemens NX, SOLIDWORKS, Enovia V6, OpenVSP, ANSYS Fluent, ANSYS Mechanical |
 | **Programming & Data** | MATLAB, Simulink, Python, C++, Arduino IDE, Power BI, Excel, SAP/ERP |
-| **Engineering** | Aerodynamic Analysis, Structural Analysis, Parametric Design, Test Procedures, Requirements Management, Data Analysis |
+| **Engineering Analysis** | Aerodynamic Analysis, Structural Analysis, Parametric Design, Test Procedures, Requirements Management, Data Analysis |
 | **Manufacturing** | Additive Manufacturing, Mechanical Fabrication, Hands-on Assembly |
 | **Professional** | Project Management, Technical Documentation, Process Mapping, Cross-functional Collaboration |
 | **Languages** | English, French |
@@ -26,11 +26,11 @@ This portfolio highlights selected engineering projects involving structural des
 
 ### Pratt & Whitney Canada
 
-- **Global Process Compliance Intern — Summer 2026:** Leading project management activities for a cross-functional process improvement initiative, facilitating workshops, mapping workflows, and supporting standardized process documentation.
+- **Global Process Compliance Intern — Summer 2026:** Supporting cross-functional process improvement initiatives through workshop facilitation, workflow mapping, project coordination, and technical process documentation.
 
 ---
 
-## Selected Projects
+## Engineering Projects
 
 ### 1. Concordia Bridge Building Team
 **Concordia University | Montreal, QC | 2025 – Present**
@@ -45,7 +45,7 @@ Led the structural design and fabrication of a 1.3 m span bridge using SOLIDWORK
 
 #### Sponsorship Director
 
-Serve on the Steel Division's Executive Committee and lead a tiered sponsorship strategy focused on building long-term partnerships and securing financial and in-kind support.
+Serve on the Executive Committee of Concordia's Steel Bridge Team, leading a tiered sponsorship strategy focused on building long-term partnerships and securing financial and in-kind support.
 
 #### Engineering Blueprints & Assembly Documentation
 
@@ -195,7 +195,7 @@ Conducted two-dimensional ANSYS Fluent simulations of a **NACA 0008 airfoil** at
 
 ## Contact
 
-I'm always happy to connect with fellow students, engineers, and professionals who share an interest in aerospace, aircraft propulsion, and sustainable aviation.
+Thanks for taking the time to explore my portfolio. If you'd like to discuss aerospace engineering, aircraft propulsion, or any of the projects featured here, I'd be happy to connect.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathan-forlini)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Jonathanforlini@gmail.com)
