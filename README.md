@@ -22,11 +22,11 @@ This portfolio highlights selected engineering projects involving structural des
 
 ---
 
-## Aerospace Experience
+## Industry Experience
 
 ### Pratt & Whitney Canada
 
-- **Global Process Compliance Intern — Summer 2026:** Supporting cross-functional process improvement initiatives through workshop facilitation, workflow mapping, project coordination, and technical process documentation.
+- **Business Process Management Intern, Global Operations — Summer 2026:** Leading the cross-functional RLPM process improvement initiative through project coordination and workshop facilitation, while supporting broader operational improvements through workflow mapping, process documentation, and procedure standardization.
 
 ---
 
