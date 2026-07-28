@@ -26,7 +26,7 @@ This portfolio highlights selected engineering projects involving structural des
 
 ### Pratt & Whitney Canada
 
-- **Business Process Management Intern, Global Operations — Summer 2026:** Leading the cross-functional RLPM process improvement initiative through project coordination and workshop facilitation, while supporting broader operational improvements through workflow mapping, process documentation, and procedure standardization.
+- **Business Process Management Intern, Global Operations — Summer 2026:** Served as Project Manager for the cross-functional RLPM continuous-improvement initiative, facilitating CORE workshops and coordinating stakeholders while contributing to process engineering, workflow standardization, KPI automation, and business analytics using Qualtrics, JavaScript, and Power BI.
 
 ---
 
