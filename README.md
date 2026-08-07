@@ -11,14 +11,15 @@ This portfolio highlights selected engineering projects involving structural des
 
 ## Engineering Toolkit
 
-| Category | Tools / Competencies |
-| :--- | :--- |
-| **CAD, PLM & Simulation** | CATIA V5, Siemens NX, SOLIDWORKS, Enovia V6, OpenVSP, ANSYS Fluent, ANSYS Mechanical |
-| **Programming & Data** | MATLAB, Simulink, Python, C++, Arduino IDE, Power BI, Excel, SAP/ERP |
-| **Engineering Analysis** | Aerodynamic Analysis, Structural Analysis, Parametric Design, Test Procedures, Requirements Management, Data Analysis |
-| **Manufacturing** | Additive Manufacturing, Mechanical Fabrication, Hands-on Assembly |
-| **Professional** | Project Management, Technical Documentation, Process Mapping, Cross-functional Collaboration |
-| **Languages** | English, French |
+| Category                          | Tools / Competencies                                                                                                         |
+| :-------------------------------- | :--------------------------------------------------------------------------------------------------------------------------- |
+| **CAD, PLM & Simulation**         | CATIA V5, Siemens NX, SOLIDWORKS, Enovia V6, OpenVSP, ANSYS Fluent, ANSYS Mechanical                                         |
+| **Programming & Automation**      | MATLAB, Simulink, Python, C++, JavaScript, VBA, Arduino IDE                                                                  |
+| **Data, Process & Business Tools** | Power BI, DAX, Excel, Qualtrics, Microsoft Visio, SAP/ERP                                                                    |
+| **Engineering Analysis**          | Aerodynamic Analysis, Structural Analysis, Parametric Design, Test Procedures, Requirements Management, Data Analysis        |
+| **Manufacturing**                 | Additive Manufacturing, Mechanical Fabrication, Hands-on Assembly                                                            |
+| **Process & Professional**        | Project Management, CORE Workshop Facilitation, Continuous Improvement, Process Mapping, RACI Development, Technical Documentation, Cross-functional Collaboration |
+| **Languages**                     | English, French                                                                                                              |
 
 ---
 
@@ -26,7 +27,11 @@ This portfolio highlights selected engineering projects involving structural des
 
 ### Pratt & Whitney Canada
 
-- **Business Process Management Intern, Global Operations — Summer 2026:** Served as Project Manager for the cross-functional RLPM continuous-improvement initiative, facilitating CORE workshops and coordinating stakeholders while contributing to process engineering, workflow standardization, KPI automation, and business analytics using Qualtrics, JavaScript, and Power BI.
+**Business Process Management Intern, Global Operations — Summer 2026**
+
+- Managed the cross-functional RLPM continuous-improvement initiative, planning and facilitating CORE workshops and developing VBA-enabled Excel tools, heat maps, and issue–solution trackers to analyze process gaps and support follow-up activities.
+- Standardized an Operations employee-onboarding process in Microsoft Visio, developed its RACI matrix, built a reusable Qualtrics KPI automation framework using JavaScript, and documented Power BI and DAX dashboard logic.
+- Managed a Supply Management intern training review and developed structured learning paths, role-specific curricula, and knowledge-transfer resources for four Operations and Supply Management departments.
 
 ---
 
