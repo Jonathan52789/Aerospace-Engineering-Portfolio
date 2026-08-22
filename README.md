@@ -29,9 +29,11 @@ This portfolio highlights selected engineering projects involving structural des
 
 **Business Process Management Intern, Global Operations — Summer 2026**
 
-- Managed the cross-functional RLPM continuous-improvement initiative, planning and facilitating CORE workshops and developing VBA-enabled Excel tools, heat maps, and issue–solution trackers to analyze process gaps and support follow-up activities.
-- Standardized an Operations employee-onboarding process in Microsoft Visio, developed its RACI matrix, built a reusable Qualtrics KPI automation framework using JavaScript, and documented Power BI and DAX dashboard logic.
-- Managed a Supply Management intern training review and developed structured learning paths, role-specific curricula, and knowledge-transfer resources for four Operations and Supply Management departments.
+- Managed an RTX Lifecycle Program Management continuous-improvement initiative focused on the aircraft-engine program lifecycle, facilitating cross-functional CORE workshops and developing VBA-enabled Excel tools, heat maps, and issue-tracking documentation.
+- Analyzed and mapped Operations workflows in Microsoft Visio, developing standardized process maps, a RACI matrix, and supporting documentation for onboarding, procurement, and continuous-improvement initiatives.
+- Developed and validated a reusable Qualtrics KPI automation framework using JavaScript Code Tasks, Scoring, Embedded Data, Workflows, and dashboards; interpreted and documented Power BI/DAX calculation logic.
+- Designed an Excel Solver optimization tool incorporating binary assignment modelling, capacity and availability constraints, preference scoring, fairness logic, automated tie-breaking, validation checks, and a user-facing dashboard.
+- Developed nine role-specific training curricula and structured learning paths across Operations and Supply Management, along with standardized knowledge-transfer resources.
 
 ---
 
