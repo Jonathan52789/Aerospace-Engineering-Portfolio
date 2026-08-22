@@ -1,6 +1,6 @@
 # Jonathan Forlini — Aerospace Engineering Portfolio
 
-Hi, I'm Jonathan, an Aerospace Engineering student at Concordia University specializing in Aerodynamics & Propulsion. I am especially interested in aircraft propulsion, thermodynamics, and sustainable aviation.
+Hi, I'm Jonathan, an Aerospace Engineering student at Concordia University specializing in Aerodynamics & Propulsion. I currently work in Hybrid-Electric Propulsion at Pratt & Whitney Canada and am especially interested in aircraft propulsion, thermodynamics, and sustainable aviation.
 
 This portfolio highlights selected engineering projects involving structural design, CAD, simulation, mechatronics, fabrication, and experimental testing.
 
@@ -26,6 +26,10 @@ This portfolio highlights selected engineering projects involving structural des
 ## Industry Experience
 
 ### Pratt & Whitney Canada
+
+**Hybrid-Electric Propulsion Engineering Intern — Fall 2026**
+
+- Support the design, testing, integration, and verification of the electrical propulsion system for the RTX Hybrid-Electric Flight Demonstrator as the program progresses toward first flight.
 
 **Business Process Management Intern, Global Operations — Summer 2026**
 
@@ -205,6 +209,4 @@ Conducted two-dimensional ANSYS Fluent simulations of a **NACA 0008 airfoil** at
 Thanks for taking the time to explore my portfolio. If you'd like to discuss aerospace engineering, aircraft propulsion, or any of the projects featured here, I'd be happy to connect.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathan-forlini)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Jonathanforlini@gmail.com)
-
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Jonathanforlini@gmail.com)
