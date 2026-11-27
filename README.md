@@ -1,8 +1,8 @@
 # Jonathan Forlini — Aerospace Engineering Portfolio
 
-Hi, I'm Jonathan, an Aerospace Engineering student at Concordia University specializing in Aerodynamics & Propulsion. I currently work in Hybrid-Electric Propulsion at Pratt & Whitney Canada and am especially interested in aircraft propulsion, thermodynamics, and sustainable aviation.
+Hi, I'm Jonathan, an Aerospace Engineering student at Concordia University specializing in Aerodynamics & Propulsion. At Pratt & Whitney Canada, I work on electric-powertrain and aircraft integration for a hybrid-electric flight demonstrator, with experience in engineering simulation, software development, and hands-on testing.
 
-This portfolio highlights selected engineering projects involving structural design, CAD, simulation, mechatronics, fabrication, and experimental testing.
+This portfolio presents selected academic and independent projects in structural design, CAD, simulation, mechatronics, fabrication, and testing.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathan-forlini)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Jonathanforlini@gmail.com)
@@ -14,9 +14,8 @@ This portfolio highlights selected engineering projects involving structural des
 | Category                          | Tools / Competencies                                                                                                         |
 | :-------------------------------- | :--------------------------------------------------------------------------------------------------------------------------- |
 | **CAD, PLM & Simulation**         | CATIA V5, Siemens NX, SOLIDWORKS, Enovia V6, OpenVSP, ANSYS Fluent, ANSYS Mechanical                                         |
-| **Programming & Automation**      | MATLAB, Simulink, Python, C++, JavaScript, VBA, Arduino IDE                                                                  |
-| **Data, Process & Business Tools** | Power BI, DAX, Excel, Qualtrics, Microsoft Visio, SAP/ERP                                                                    |
-| **Engineering Analysis**          | Aerodynamic Analysis, Structural Analysis, Parametric Design, Test Procedures, Requirements Management, Data Analysis        |
+| **Programming & Automation** | MATLAB, Simulink/Simscape, Python, C++, JavaScript, VBA, Arduino IDE |
+| **Engineering Analysis** | Battery and mission-profile analysis, aerodynamic and structural analysis, parametric design, fluid-system modeling, test procedures, requirements management |
 | **Manufacturing**                 | Additive Manufacturing, Mechanical Fabrication, Hands-on Assembly                                                            |
 | **Process & Professional**        | Project Management, CORE Workshop Facilitation, Continuous Improvement, Process Mapping, RACI Development, Technical Documentation, Cross-functional Collaboration |
 | **Languages**                     | English, French                                                                                                              |
@@ -29,7 +28,11 @@ This portfolio highlights selected engineering projects involving structural des
 
 **Hybrid-Electric Propulsion Engineering Intern — Fall 2026**
 
-- Support the design, testing, integration, and verification of the electrical propulsion system for the RTX Hybrid-Electric Flight Demonstrator as the program progresses toward first flight.
+- Developed flight mission profiles and used MATLAB/Simulink battery simulations to assess operating limits and reserve capability. Presented findings and recommendations to inform cockpit power indication.
+- Reworked substantial portions of a Python charger-control application, including CAN communication, control and fault logic, hardware integration, and its user interface. Integrated and physically tested a temperature-monitoring and protection feature.
+- Assembled a bench with a physical aircraft controller and checked bidirectional communication with the charger using INCA and the charger application.
+- Built Python tools to compare CAN database revisions and trace software impacts. Mapped 216 CAN messages across interface versions to support system integration.
+- Modeled water-delivery concepts for a thermal-engine cooling subsystem in MATLAB/Simulink, presented configuration tradeoffs, and selected an approach for further evaluation. Also contributed electric-powertrain installation instructions and electrical test procedures.
 
 **Business Process Management Intern, Global Operations — Summer 2026**
 
