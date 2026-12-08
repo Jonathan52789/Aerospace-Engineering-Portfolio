@@ -30,9 +30,9 @@ This portfolio presents selected academic and independent projects in structural
 
 - Developed flight mission profiles and used MATLAB/Simulink battery simulations to assess operating limits and reserve capability. Presented findings and recommendations to inform cockpit power indication.
 - Reworked substantial portions of a Python charger-control application, including CAN communication, control and fault logic, hardware integration, and its user interface. Integrated and physically tested a temperature-monitoring and protection feature.
-- Assembled a bench with a physical aircraft controller and checked bidirectional communication with the charger using INCA and the charger application.
-- Built Python tools to compare CAN database revisions and trace software impacts. Mapped 216 CAN messages across interface versions to support system integration.
-- Modeled water-delivery concepts for a thermal-engine cooling subsystem in MATLAB/Simulink, presented configuration tradeoffs, and selected an approach for further evaluation. Also contributed electric-powertrain installation instructions and electrical test procedures.
+- Built ECU/charger test benches and successfully checked communication among the charger, ECU, and simulated battery within the tested setup.
+- Built Python tools to compare CAN database revisions and trace software impacts. Mapped messages and signals across interface versions to support system integration.
+- Proposed and compared fluid-system concepts using sizing calculations, simulation, and a Pugh matrix, then completed the design and sizing of the selected concept. Also contributed electric-powertrain installation instructions and electrical test procedures.
 
 **Business Process Management Intern, Global Operations — Summer 2026**
 
