@@ -16,6 +16,7 @@ This portfolio presents selected academic and independent projects in structural
 | **CAD, PLM & Simulation**         | CATIA V5, Siemens NX, SOLIDWORKS, Enovia V6, OpenVSP, ANSYS Fluent, ANSYS Mechanical                                         |
 | **Programming & Automation** | MATLAB, Simulink/Simscape, Python, C++, JavaScript, VBA, Arduino IDE |
 | **Engineering Analysis** | Battery and mission-profile analysis, aerodynamic and structural analysis, parametric design, fluid-system modeling, test procedures, requirements management |
+| **Systems & Testing** | CAN/DBC, test-bench integration, Modbus TCP, Qt, Jama, electrical troubleshooting |
 | **Manufacturing**                 | Additive Manufacturing, Mechanical Fabrication, Hands-on Assembly                                                            |
 | **Process & Professional**        | Project Management, CORE Workshop Facilitation, Continuous Improvement, Process Mapping, RACI Development, Technical Documentation, Cross-functional Collaboration |
 | **Languages**                     | English, French                                                                                                              |
