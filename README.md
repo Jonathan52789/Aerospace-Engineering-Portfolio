@@ -1,6 +1,6 @@
 # Jonathan Forlini — Aerospace Engineering Portfolio
 
-Hi, I'm Jonathan, an Aerospace Engineering student at Concordia University specializing in Aerodynamics & Propulsion. At Pratt & Whitney Canada, I work on electric-powertrain and aircraft integration for a hybrid-electric flight demonstrator, with experience in engineering simulation, software development, and hands-on testing.
+Hi, I'm Jonathan, an Aerospace Engineering student at Concordia University specializing in Aerodynamics & Propulsion. During my Fall 2026 internship at Pratt & Whitney Canada, I worked on electric-powertrain and aircraft integration for the RTX Hybrid-Electric Flight Demonstrator, with experience in engineering simulation, software development, and hands-on testing.
 
 This portfolio presents selected academic and independent projects in structural design, CAD, simulation, mechatronics, fabrication, and testing.
 
@@ -28,11 +28,12 @@ This portfolio presents selected academic and independent projects in structural
 
 **Hybrid-Electric Propulsion Engineering Intern — Fall 2026**
 
-- Developed flight mission profiles and used MATLAB/Simulink battery simulations to assess operating limits and reserve capability. Presented findings and recommendations to inform cockpit power indication.
-- Reworked substantial portions of a Python charger-control application, including CAN communication, control and fault logic, hardware integration, and its user interface. Integrated and physically tested a temperature-monitoring and protection feature.
-- Built ECU/charger test benches and successfully checked communication among the charger, ECU, and simulated battery within the tested setup.
-- Built Python tools to compare CAN database revisions and trace software impacts. Mapped messages and signals across interface versions to support system integration.
-- Proposed and compared fluid-system concepts using sizing calculations, simulation, and a Pugh matrix, then completed the design and sizing of the selected concept. Also contributed electric-powertrain installation instructions and electrical test procedures.
+- Developed flight mission power-demand profiles and used MATLAB to assess battery performance, operating limits, and reserve capability. Documented the findings in a released engineering report and formal memo, and presented recommendations for cockpit power indication.
+- Reworked substantial portions of a Python charger-control application, including CAN communication and message timing, state and fault logic, hardware integration, and the user interface. Integrated and physically tested temperature monitoring and overtemperature protection.
+- Built ECU and charger test benches and completed communication checks with simulated battery messages. Designed and built harnesses for a BMU emulator test bench, configured its hardware and software, and validated the assembled setup’s functionality.
+- Developed Python tools to analyze CAN interface changes and mapped messages and signals across interface versions to support translator development. Completed assigned engineering requirements work in Jama.
+- Compared fluid-system concepts using sizing calculations, MATLAB/Simulink/Simscape models of pressure, flow, and thermal behavior, and a Pugh matrix. Completed a preliminary cooling assessment and delivered the selected system’s final design and sizing to the team.
+- Contributed electric-powertrain installation instructions and electrical test procedures, and documented high-voltage cable inspection findings in formal reports.
 
 **Business Process Management Intern, Global Operations — Summer 2026**
 
