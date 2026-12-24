@@ -12,9 +12,9 @@ Led the structural design and fabrication of a 1.3 m span bridge using SOLIDWORK
 
 ## Engineering Blueprints & Assembly Documentation
 
-- [Initial Truss Configuration (PDF)](../../Initial-Truss-Configuration.pdf)
-- [Preliminary Bridge Sketch (PDF)](../../Preliminary-Bridge-Sketch.pdf)
-- [Final Bridge Assembly Blueprint (PDF)](../../Final-Bridge-Assembly.pdf)
+- [Initial Truss Configuration (PDF)](Initial-Truss-Configuration.pdf)
+- [Preliminary Bridge Sketch (PDF)](Preliminary-Bridge-Sketch.pdf)
+- [Final Bridge Assembly Blueprint (PDF)](Final-Bridge-Assembly.pdf)
 
 <p align="center">
   <img width="50%" alt="Initial Truss" src="https://github.com/user-attachments/assets/6aca5bb8-1c04-4f9c-866f-cfa957af3f17" />
