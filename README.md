@@ -65,9 +65,9 @@ Serve on the Executive Committee, guiding the strategic direction, sponsorship p
 
 #### Engineering Blueprints & Assembly Documentation
 
-- [Initial Truss Configuration (PDF)](Initial-Truss-Configuration.pdf)
-- [Preliminary Bridge Sketch (PDF)](Preliminary-Bridge-Sketch.pdf)
-- [Final Bridge Assembly Blueprint (PDF)](Final-Bridge-Assembly.pdf)
+- [Initial Truss Configuration (PDF)](Projects/Bridge-Building-Team/Initial-Truss-Configuration.pdf)
+- [Preliminary Bridge Sketch (PDF)](Projects/Bridge-Building-Team/Preliminary-Bridge-Sketch.pdf)
+- [Final Bridge Assembly Blueprint (PDF)](Projects/Bridge-Building-Team/Final-Bridge-Assembly.pdf)
 
 <p align="center">
   <img width="50%" alt="Initial Truss" src="https://github.com/user-attachments/assets/6aca5bb8-1c04-4f9c-866f-cfa957af3f17" />
