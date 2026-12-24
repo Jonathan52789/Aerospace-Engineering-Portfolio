@@ -20,11 +20,10 @@ Designed and built a functional remote-controlled McLaren 765LT scale model comb
   <img src="https://github.com/user-attachments/assets/0f53c9af-d713-41ac-a33c-0c848c38e29d" width="48%" alt="Internal electronics and wiring">
 </p>
 
+
 ## Functional Demonstration
 
-<p align="center">
-  <video src="https://github.com/user-attachments/assets/2cc91398-2c4f-4147-98bc-ff3ed191e31c" width="600" muted controls loop></video>
-</p>
+https://github.com/user-attachments/assets/2cc91398-2c4f-4147-98bc-ff3ed191e31c
 
 ---
 
