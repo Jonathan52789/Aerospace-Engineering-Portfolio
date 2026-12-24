@@ -1,4 +1,3 @@
-
 # ANSYS Simulation Practice
 
 **Independent Engineering Practice | 2025**
@@ -12,11 +11,22 @@ Independent exercises completed to develop familiarity with ANSYS Mechanical and
 - **Steady-State Thermal Analysis:** Evaluated heat transfer through a structural-steel block with prescribed boundary temperatures.
 - **Static Structural Analysis:** Evaluated deformation and stress distribution in an aluminum L-bracket under load.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/ba25c446-10d5-4731-b8d1-cc62a86a2e8b" width="32%" alt="Thermal Analysis">
-  <img src="https://github.com/user-attachments/assets/7087897d-40cb-481d-beee-74edcdf82632" width="32%" alt="Static Structural Analysis">
-  <img src="https://github.com/user-attachments/assets/d8417f2c-c12f-4424-a885-5ec020bfa109" width="32%" alt="Section View Internal Stress">
-</p>
+<table align="center">
+  <tr>
+    <td width="33%" align="center">
+      <img src="https://github.com/user-attachments/assets/ba25c446-10d5-4731-b8d1-cc62a86a2e8b" width="100%" alt="Thermal Analysis">
+      <br><em>Steady-state thermal analysis</em>
+    </td>
+    <td width="33%" align="center">
+      <img src="https://github.com/user-attachments/assets/7087897d-40cb-481d-beee-74edcdf82632" width="100%" alt="Static Structural Analysis">
+      <br><em>L-bracket structural analysis</em>
+    </td>
+    <td width="33%" align="center">
+      <img src="https://github.com/user-attachments/assets/d8417f2c-c12f-4424-a885-5ec020bfa109" width="100%" alt="Cross-sectional stress distribution">
+      <br><em>Cross-sectional internal stress distribution</em>
+    </td>
+  </tr>
+</table>
 
 ## Computational Fluid Dynamics
 
@@ -24,22 +34,35 @@ Conducted two-dimensional ANSYS Fluent simulations of a **NACA 0008 airfoil** at
 
 ### 0° and 16° Angle-of-Attack Comparison
 
-
 **Pressure contours**
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/7ffb0945-b7a1-47a4-b49f-a9f7b7e9e917" width="48%" alt="0 Degree Pressure Contour">
-  <img src="https://github.com/user-attachments/assets/255da128-9391-47b9-9fb0-55f1863c6d95" width="48%" alt="16 Degree Pressure Contour">
-</p>
-
+<table align="center">
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github.com/user-attachments/assets/7ffb0945-b7a1-47a4-b49f-a9f7b7e9e917" width="100%" alt="0 Degree Pressure Contour">
+      <br><em>0° angle of attack</em>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github.com/user-attachments/assets/255da128-9391-47b9-9fb0-55f1863c6d95" width="100%" alt="16 Degree Pressure Contour">
+      <br><em>16° angle of attack</em>
+    </td>
+  </tr>
+</table>
 
 **Velocity contours**
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/4481600d-a857-4916-a843-ee0d6dc6cb8e" width="48%" alt="0 Degree Velocity Contour">
-  <img src="https://github.com/user-attachments/assets/ac84d529-80be-495f-9782-86a85b646aad" width="48%" alt="16 Degree Velocity Contour">
-</p>
-
+<table align="center">
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github.com/user-attachments/assets/4481600d-a857-4916-a843-ee0d6dc6cb8e" width="100%" alt="0 Degree Velocity Contour">
+      <br><em>0° angle of attack</em>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github.com/user-attachments/assets/ac84d529-80be-495f-9782-86a85b646aad" width="100%" alt="16 Degree Velocity Contour">
+      <br><em>16° angle of attack</em>
+    </td>
+  </tr>
+</table>
 
 **Near-wall flow comparison**
 
@@ -52,7 +75,6 @@ Conducted two-dimensional ANSYS Fluent simulations of a **NACA 0008 airfoil** at
   <img src="https://github.com/user-attachments/assets/86889339-bda4-4511-9eea-96da1eaaaeb3" width="65%" alt="16 Degree Velocity Close-up">
   <br><em>16° angle of attack</em>
 </p>
-
 
 ## Simulation Results
 
@@ -79,7 +101,6 @@ Conducted two-dimensional ANSYS Fluent simulations of a **NACA 0008 airfoil** at
     <td>16</td><td>3</td><td>0.546522</td><td>2.01167</td>
   </tr>
 </table>
-
 
 ## Project File
 
