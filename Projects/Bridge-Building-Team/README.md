@@ -31,7 +31,7 @@ Led the structural design and fabrication of a 1.3 m span bridge using SOLIDWORK
 
 ## Sponsorship Director — Steel Bridge Team
 
-Serve on the Executive Committee, guiding the strategic direction, sponsorship planning, and industry partnerships of Concordia's Steel Bridge Team. Develop and execute a tiered sponsorship strategy while contributing to the fabrication, assembly, and testing of the team's steel bridge.
+Serve on the Executive Committee, guiding the strategic direction, sponsorship planning, and industry partnerships of Concordia's Steel Bridge Team. Developed and executing a tiered sponsorship strategy while contributing to the fabrication, assembly, and testing of the team's steel bridge.
 
 ---
 
