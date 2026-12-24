@@ -24,12 +24,14 @@ Conducted two-dimensional ANSYS Fluent simulations of a **NACA 0008 airfoil** at
 
 ### 0° and 16° Angle-of-Attack Comparison
 
+
 **Pressure contours**
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/7ffb0945-b7a1-47a4-b49f-a9f7b7e9e917" width="48%" alt="0 Degree Pressure Contour">
-  <img src="https://github.com/user-attachments/assets/255da128-9391-47a4-b49f-a9f7b7e9e917" width="48%" alt="16 Degree Pressure Contour">
+  <img src="https://github.com/user-attachments/assets/255da128-9391-47b9-9fb0-55f1863c6d95" width="48%" alt="16 Degree Pressure Contour">
 </p>
+
 
 **Velocity contours**
 
@@ -38,18 +40,46 @@ Conducted two-dimensional ANSYS Fluent simulations of a **NACA 0008 airfoil** at
   <img src="https://github.com/user-attachments/assets/ac84d529-80be-495f-9782-86a85b646aad" width="48%" alt="16 Degree Velocity Contour">
 </p>
 
+
 **Near-wall flow comparison**
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a4e33115-3c70-4f6a-9172-1000be06332c" width="48%" alt="0 Degree Velocity Close-up">
-  <img src="https://github.com/user-attachments/assets/86889339-bda4-4511-9eea-96da1eaaaeb3" width="48%" alt="16 Degree Velocity Close-up">
+  <img src="https://github.com/user-attachments/assets/a4e33115-3c70-4f6a-9172-1000be06332c" width="65%" alt="0 Degree Velocity Close-up">
+  <br><em>0° angle of attack</em>
 </p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/86889339-bda4-4511-9eea-96da1eaaaeb3" width="65%" alt="16 Degree Velocity Close-up">
+  <br><em>16° angle of attack</em>
+</p>
+
 
 ## Simulation Results
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/0b8f0fec-3ea9-4743-9c06-6d8214fda658" alt="NACA 0008 Results Table">
-</p>
+<table align="center">
+  <tr>
+    <th>Angle of Attack (°)</th>
+    <th>Velocity (m/s)</th>
+    <th>Drag Force (N)</th>
+    <th>Lift Force (N)</th>
+  </tr>
+  <tr align="center">
+    <td>0</td><td>3</td><td>0.0543322</td><td>-0.00503302</td>
+  </tr>
+  <tr align="center">
+    <td>4</td><td>3</td><td>0.0675573</td><td>0.70639</td>
+  </tr>
+  <tr align="center">
+    <td>8</td><td>3</td><td>0.111271</td><td>1.41112</td>
+  </tr>
+  <tr align="center">
+    <td>12</td><td>3</td><td>0.181823</td><td>2.08766</td>
+  </tr>
+  <tr align="center">
+    <td>16</td><td>3</td><td>0.546522</td><td>2.01167</td>
+  </tr>
+</table>
+
 
 ## Project File
 
