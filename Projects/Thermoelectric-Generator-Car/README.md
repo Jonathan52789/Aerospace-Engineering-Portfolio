@@ -10,12 +10,30 @@ The final configuration maintained an average output of approximately **1.4 V** 
 
 ## Cooling and Voltage Iterations
 
-| Configuration | Voltage Output |
-| :--- | ---: |
-| Ambient Cooling | 0.4 V |
-| Ice Bowl Configuration | 0.7 V |
-| Heat Sink Integration | 1.1 V |
-| Heat Sink with Onboard Ice Reservoir | ~1.4 V |
+
+<table align="center">
+  <tr>
+    <th>Configuration</th>
+    <th>Voltage Output</th>
+  </tr>
+  <tr>
+    <td>Ambient Cooling</td>
+    <td align="center">0.4 V</td>
+  </tr>
+  <tr>
+    <td>Ice Bowl Configuration</td>
+    <td align="center">0.7 V</td>
+  </tr>
+  <tr>
+    <td>Heat Sink Integration</td>
+    <td align="center">1.1 V</td>
+  </tr>
+  <tr>
+    <td>Heat Sink with Onboard Ice Reservoir</td>
+    <td align="center"><strong>~1.4 V</strong></td>
+  </tr>
+</table>
+
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/beefbfa3-8851-44fd-af03-7cbe9853ad7a" width="32%" alt="TEG prototype iteration 1">
