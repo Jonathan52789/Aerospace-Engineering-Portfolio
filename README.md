@@ -22,7 +22,7 @@ This portfolio presents selected academic and independent engineering projects, 
     <td width="65%">
       <h3>Concordia Bridge Building Team</h3>
       <em>Concordia University | 2025 – Present</em>
-      <p>Led the structural design and fabrication of a 1.3 m span bridge, achieving a <strong>486 kg ultimate load</strong> and placing <strong>9th out of 31 teams nationally</strong> at the Troitsky Bridge Competition. Currently serve as Sponsorship Director of the Steel Bridge Team.</p>
+      <p>Led the structural design and fabrication of a 1.3 m span bridge that sustained a <strong>486 kg ultimate load</strong>, achieved the <strong>highest structural efficiency among Concordia's five teams</strong>, and placed <strong>9th out of 31 teams nationally</strong> at the Troitsky Bridge Competition. Currently serve as Sponsorship Director for the Steel Division and contribute to the design and fabrication of a Troitsky competition bridge.</p>
       <p><strong>Skills:</strong> SOLIDWORKS, structural design, manufacturing drawings, fabrication, experimental testing, team leadership.</p>
       <a href="Projects/Bridge-Building-Team/README.md"><strong>View Project Documentation →</strong></a>
     </td>
